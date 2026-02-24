@@ -17,3 +17,8 @@ I enjoy exploring new tech tools and improving my coding skills every day!
 
 ## Career Goals
 I aim to become a skilled developer and contribute to impactful projects.
+
+## Skills
+- Basic Git commands
+- VS Code
+- Markdown formatting
